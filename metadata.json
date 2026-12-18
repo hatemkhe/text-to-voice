@@ -1,0 +1,5 @@
+{
+  "name": "Text to spesh",
+  "description": "transforme the text to voice",
+  "requestFramePermissions": [],
+}
