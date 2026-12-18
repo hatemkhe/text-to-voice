@@ -1,5 +1,6 @@
 {
-  "name": "Text to spesh",
-  "description": "transforme the text to voice",
+  "name": "صوتك الذكي - تحويل النص إلى كلام واقعي",
+  "description": "منصة احترافية ومجانية لتحويل النصوص العربية والإنجليزية إلى أصوات بشرية طبيعية وواقعية بدقة عالية مع خيارات أصوات متعددة وتحميل مباشر.",
   "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
